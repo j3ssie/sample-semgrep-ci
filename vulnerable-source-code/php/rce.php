@@ -4,5 +4,5 @@
 if (isset($_GET['code'])) {
     $user_code = $_GET['code'];
     eval($user_code); // Simulated vulnerability - executing user-provided code
-}
+}// test
 ?>
