@@ -1,4 +1,4 @@
-# Github Action Example with Semgrep SAST
+# Github Action Example with Semgrep SAST some test
 
 This repository contains an example workflow showcasing the integration of Semgrep, a powerful static analysis tool, within a GitHub Actions workflow for performing Static Application Security Testing (SAST).
 
